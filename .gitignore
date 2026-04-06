@@ -1,23 +1,30 @@
-# Логи и временные файлы
-*.log
-*.tmp
-*.swp
-
-# Файлы IDE (Visual Studio Code, JetBrains и др.)
-.vscode/
-.idea/
-
-# Системные файлы (macOS)
-.DS_Store
-
-# Зависимости (Node.js, Python и др.)
-node_modules/
-__pycache__/
-venv/
-*.pyc
-
-# Скомпилированные бинарные файлы
+# Compiled and binary files
 *.exe
 *.dll
 *.so
+*.a
+*.obj
 *.out
+*.pdb
+*.ilk
+
+# Dependencies
+packages/
+bin/
+obj/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Editors
+.vs/
+.ReSharper/
+*.userprefs
+
+# OS generated files
+$RECYCLE.BIN/
+Thumbs.db
+ehthumbs.db
+Icon?
